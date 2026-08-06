@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florida Dental Clinics | عيادات فلوريدا لطب وتجميل الأسنان - الزقازيق</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold-deep:#8C6D2F;
+    --gold:#B08D45;
+    --gold-light:#D9BE86;
+    --gold-tint:#F3E9D6;
+    --ivory:#FBF8F2;
+    --charcoal:#2B2620;
+  }
+  *{font-family:'Tajawal',sans-serif;}
+  h1,h2,h3,h4,.display{font-family:'Cairo',sans-serif;}
+  body{background:var(--ivory); color:var(--charcoal);}
+  .gold-grad{background:linear-gradient(135deg,var(--gold-deep),var(--gold) 55%,var(--gold-light));}
+  .text-gold{color:var(--gold);}
+  .text-gold-deep{color:var(--gold-deep);}
+  .bg-gold{background-color:var(--gold);}
+  .bg-gold-tint{background-color:var(--gold-tint);}
+  .border-gold{border-color:var(--gold);}
+
+  /* Dental arch divider - the signature element */
+  .arch-divider{
+    width:100%;
+    height:60px;
+    display:block;
+  }
+
+  .tooth-mark{
+    position:relative;
+  }
+  .tooth-mark::before{
+    content:"";
+    position:absolute;
+    top:-2px; right:0;
+    width:34px; height:34px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23B08D45' d='M50 8c-10 0-14 6-22 6-11 0-18 9-18 22 0 15 8 26 8 40 0 8 4 16 12 16 9 0 9-14 12-24 2-6 4-9 8-9s6 3 8 9c3 10 3 24 12 24 8 0 12-8 12-16 0-14 8-25 8-40 0-13-7-22-18-22-8 0-12-6-22-6z'/%3E%3C/svg%3E");
+    background-size:contain; background-repeat:no-repeat;
+  }
+
+  .card-hover{transition:transform .35s ease, box-shadow .35s ease;}
+  .card-hover:hover{transform:translateY(-8px); box-shadow:0 20px 40px -12px rgba(140,109,47,.35);}
+
+  .fade-up{animation:fadeUp .8s ease both;}
+  @keyframes fadeUp{from{opacity:0; transform:translateY(24px);} to{opacity:1; transform:translateY(0);}}
+
+  .ba-slider{position:relative; overflow:hidden; border-radius:1rem;}
+  .ba-slider .after-img{clip-path:inset(0 0 0 50%);}
+  .ba-slider:hover .after-img{clip-path:inset(0 0 0 0%);}
+  .ba-slider .after-img{transition:clip-path .6s ease;}
+  .ba-divider{position:absolute; top:0; bottom:0; right:50%; width:2px; background:#fff; box-shadow:0 0 0 3px rgba(255,255,255,.4);}
+  .ba-slider:hover .ba-divider{right:0%; transition:right .6s ease;}
+  .ba-slider .ba-divider{transition:right .6s ease;}
+
+  select{background-image:none;}
+
+  @media (prefers-reduced-motion: reduce){
+    .fade-up, .card-hover, .ba-slider .after-img, .ba-slider .ba-divider{animation:none!important; transition:none!important;}
+  }
+
+  :focus-visible{outline:3px solid var(--gold-deep); outline-offset:2px;}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- ===== Header ===== -->
+<header class="sticky top-0 z-50 bg-ivory/90 backdrop-blur border-b border-gold-light" style="background-color:rgba(251,248,242,.92);">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <svg width="38" height="38" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="#B08D45" stroke-width="4"/><path fill="#B08D45" d="M50 22c-7 0-10 4-16 4-8 0-13 6-13 16 0 11 6 19 6 29 0 6 3 11 8 11 6 0 6-10 9-17 1-4 3-6 6-6s5 2 6 6c3 7 3 17 9 17 5 0 8-5 8-11 0-10 6-18 6-29 0-10-5-16-13-16-6 0-9-4-16-4z"/></svg>
+      <span class="display font-extrabold text-lg md:text-xl text-gold-deep">Florida <span class="font-light text-charcoal">Dental Clinics</span></span>
+    </div>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#services" class="hover:text-gold-deep transition">خدماتنا</a>
+      <a href="#before-after" class="hover:text-gold-deep transition">قبل وبعد</a>
+      <a href="#why-us" class="hover:text-gold-deep transition">لماذا نحن</a>
+      <a href="#booking" class="hover:text-gold-deep transition">احجز الآن</a>
+    </nav>
+    <a href="https://wa.me/201012396044?text=%D8%A7%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7" target="_blank" rel="noopener"
+     class="gold-grad text-white text-sm md:text-base font-bold px-4 md:px-6 py-2.5 rounded-full shadow-md hover:shadow-lg transition">
+      احجز كشفك الآن
+    </a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 bg-gold-tint" style="clip-path:ellipse(120% 100% at 50% 0%);"></div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 pt-14 md:pt-24 pb-20 md:pb-28 relative grid md:grid-cols-2 gap-12 items-center">
+    <div class="fade-up">
+      <span class="inline-block bg-gold-tint text-gold-deep border border-gold-light text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-5">أفضل عيادات تقويم وزراعة وتجميل الأسنان في الزقازيق</span>
+      <h1 class="display font-black leading-tight text-4xl md:text-6xl text-charcoal mb-6">
+        ابتسامة تليق بك، بأحدث <span class="text-gold-deep">تقنيات طب الأسنان</span>
+      </h1>
+      <p class="text-base md:text-lg text-charcoal/70 leading-relaxed mb-8 max-w-xl">
+        فريق من استشاريي الأسنان وأحدث أجهزة التشخيص والتعقيم، لنقدّم لك رعاية دقيقة وآمنة في كل خطوة، من الاستشارة الأولى حتى تحصل على ابتسامتك المثالية.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="https://wa.me/201012396044?text=%D8%A7%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7" target="_blank" rel="noopener"
+           class="gold-grad text-white font-bold px-7 py-3.5 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition flex items-center gap-2">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.23h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm0 18.2h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.02-.2-.31a8.2 8.2 0 1 1 6.96 3.85zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.12.25-.29.37-.44.13-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.42.06-.64.31-.22.24-.85.83-.85 2.02s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          احجز كشفك الآن
+        </a>
+        <a href="#services" class="border-2 border-gold text-gold-deep font-bold px-7 py-3.5 rounded-full hover:bg-gold-tint transition">تعرف على خدماتنا</a>
+      </div>
+      <div class="flex items-center gap-8 mt-10 text-center">
+        <div><div class="display font-extrabold text-2xl text-gold-deep">+12</div><div class="text-xs text-charcoal/60 mt-1">سنة خبرة</div></div>
+        <div class="w-px h-10 bg-gold-light"></div>
+        <div><div class="display font-extrabold text-2xl text-gold-deep">+5000</div><div class="text-xs text-charcoal/60 mt-1">ابتسامة سعيدة</div></div>
+        <div class="w-px h-10 bg-gold-light"></div>
+        <div><div class="display font-extrabold text-2xl text-gold-deep">100%</div><div class="text-xs text-charcoal/60 mt-1">تعقيم آمن</div></div>
+      </div>
+    </div>
+    <div class="relative fade-up" style="animation-delay:.15s">
+      <div class="aspect-square max-w-md mx-auto rounded-[2.5rem] gold-grad p-1 shadow-2xl">
+        <div class="w-full h-full rounded-[2.3rem] bg-white flex items-center justify-center overflow-hidden">
+          <!-- <svg viewBox="0 0 200 200" class="w-2/3 h-2/3"> -->
+            <img src="pngtree-a-smiling-male-dentist-in-a-white-coat-stands-with-his-image_16376121.jpg" alt="test">
+            <path fill="#F3E9D6" d="M100 18c-15 0-21 8-33 8-16 0-27 12-27 32 0 22 12 38 12 58 0 12 6 22 16 22 12 0 12-20 18-34 3-8 6-12 14-12s11 4 14 12c6 14 6 34 18 34 10 0 16-10 16-22 0-20 12-36 12-58 0-20-11-32-27-32-12 0-18-8-33-8z"/>
+            <path fill="none" stroke="#B08D45" stroke-width="3" d="M100 18c-15 0-21 8-33 8-16 0-27 12-27 32 0 22 12 38 12 58 0 12 6 22 16 22 12 0 12-20 18-34 3-8 6-12 14-12s11 4 14 12c6 14 6 34 18 34 10 0 16-10 16-22 0-20 12-36 12-58 0-20-11-32-27-32-12 0-18-8-33-8z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="absolute -bottom-5 -right-5 bg-white shadow-xl rounded-2xl px-5 py-4 border border-gold-light hidden sm:block">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-green-500 inline-block"></span>
+          <span class="text-sm font-bold">الحجوزات مفتوحة اليوم</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <svg class="arch-divider" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FBF8F2" d="M0 60 Q 360 0 720 40 Q 1080 80 1440 20 L1440 60 Z"/></svg>
+</section>
+
+<!-- ===== Services ===== -->
+<section id="services" class="max-w-7xl mx-auto px-5 md:px-8 py-16 md:py-24">
+  <div class="text-center max-w-2xl mx-auto mb-14">
+    <span class="text-gold-deep font-bold text-sm">خدماتنا الرئيسية</span>
+    <h2 class="display font-extrabold text-3xl md:text-4xl mt-2 mb-4">رعاية متكاملة لكل احتياجات أسنانك</h2>
+    <p class="text-charcoal/60">من التقويم إلى الزراعة والتجميل، نقدّم خطة علاج مخصصة لكل حالة بأيدي استشاريين متخصصين.</p>
+  </div>
+  <div class="grid md:grid-cols-3 gap-7">
+    <div class="card-hover bg-white rounded-2xl p-8 border border-gold-light/60 shadow-sm">
+      <div class="w-16 h-16 rounded-xl bg-gold-tint flex items-center justify-center mb-6">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8C6D2F" stroke-width="1.8"><path d="M6 3h12M8 3v4a4 4 0 0 0 8 0V3M6 12c0 4 2 8 3 8s1-4 3-4 2 4 3 4 3-4 3-8"/></svg>
+      </div>
+      <h3 class="display font-bold text-xl mb-3">تقويم الأسنان</h3>
+      <p class="text-charcoal/60 text-sm leading-relaxed mb-4">تقويم معدني وشفاف بأحدث الأنظمة العالمية لتصحيح الإطباق ومحاذاة الأسنان بدقة وراحة.</p>
+      <a href="#booking" class="text-gold-deep font-bold text-sm inline-flex items-center gap-1">احجز استشارة <span>←</span></a>
+    </div>
+    <div class="card-hover bg-white rounded-2xl p-8 border border-gold-light/60 shadow-sm">
+      <div class="w-16 h-16 rounded-xl bg-gold-tint flex items-center justify-center mb-6">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8C6D2F" stroke-width="1.8"><path d="M12 2v6M9 5h6M7 11c0 6 2 11 5 11s5-5 5-11a5 5 0 0 0-10 0Z"/></svg>
+      </div>
+      <h3 class="display font-bold text-xl mb-3">زراعة الأسنان</h3>
+      <p class="text-charcoal/60 text-sm leading-relaxed mb-4">زراعة فورية ومتأخرة بأحدث الغرسات الألمانية والسويسرية، مع خطة تعافٍ آمنة ومتابعة دقيقة.</p>
+      <a href="#booking" class="text-gold-deep font-bold text-sm inline-flex items-center gap-1">احجز استشارة <span>←</span></a>
+    </div>
+    <div class="card-hover bg-white rounded-2xl p-8 border border-gold-light/60 shadow-sm">
+      <div class="w-16 h-16 rounded-xl bg-gold-tint flex items-center justify-center mb-6">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8C6D2F" stroke-width="1.8"><path d="M12 2l2.5 5 5.5.8-4 4 1 5.4L12 14.8 6.9 17.2l1-5.4-4-4 5.5-.8L12 2Z"/></svg>
+      </div>
+      <h3 class="display font-bold text-xl mb-3">تجميل وتبييض الأسنان</h3>
+      <p class="text-charcoal/60 text-sm leading-relaxed mb-4">ابتسامة هوليوود، فينير، وتبييض احترافي بالليزر لنتائج طبيعية تدوم لسنوات.</p>
+      <a href="#booking" class="text-gold-deep font-bold text-sm inline-flex items-center gap-1">احجز استشارة <span>←</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Before / After ===== -->
+<section id="before-after" class="bg-charcoal py-16 md:py-24" style="background-color:#221E19;">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="text-gold font-bold text-sm">نتائج حقيقية</span>
+      <h2 class="display font-extrabold text-3xl md:text-4xl text-white mt-2 mb-4">قبل وبعد.. شاهد الفرق بنفسك</h2>
+      <p class="text-white/60">مرّر الفأرة (أو المس الصورة) لترى نتيجة العلاج قبل وبعد لبعض حالاتنا.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="ba-slider aspect-[4/5] shadow-2xl">
+          <!-- ضع هنا رابط صورة "قبل" لحالة التقويم -->
+          <img src="Screenshot 2026-08-06 195644.png" alt="حالة تقويم أسنان قبل العلاج" class="absolute inset-0 w-full h-full object-cover">
+          <!-- ضع هنا رابط صورة "بعد" لنفس الحالة -->
+          <img src="/Screenshot 2026-08-06 195702.png" alt="حالة تقويم أسنان بعد التقويم" class="after-img absolute inset-0 w-full h-full object-cover">
+          <span class="absolute top-4 right-4 bg-black/50 text-white text-xs font-bold px-3 py-1 rounded-full">بعد</span>
+          <span class="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1 rounded-full">قبل</span>
+          <div class="ba-divider"></div>
+          <span class="absolute bottom-4 right-4 left-4 text-center text-white text-sm bg-black/50 rounded-full py-1.5">حالة تقويم أسنان</span>
+      </div>
+      <div class="ba-slider aspect-[4/5] shadow-2xl">
+        <!-- ضع هنا رابط صورة "قبل" لحالة الزراعة -->
+        <img src="2.png" alt="حالة زراعة أسنان قبل العلاج" class="absolute inset-0 w-full h-full object-cover">
+        <!-- ضع هنا رابط صورة "بعد" لنفس الحالة -->
+        <img src="1.png" alt="حالة زراعة أسنان بعد العلاج" class="after-img absolute inset-0 w-full h-full object-cover">
+        <span class="absolute top-4 right-4 bg-black/50 text-white text-xs font-bold px-3 py-1 rounded-full">بعد</span>
+        <span class="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1 rounded-full">قبل</span>
+        <div class="ba-divider"></div>
+        <span class="absolute bottom-4 right-4 left-4 text-center text-white text-sm bg-black/50 rounded-full py-1.5">حالة زراعة أسنان</span>
+      </div>
+      <div class="ba-slider aspect-[4/5] shadow-2xl">
+        <!-- ضع هنا رابط صورة "قبل" لحالة التبييض -->
+        <img src="4.png" alt="حالة تبييض أسنان قبل العلاج" class="absolute inset-0 w-full h-full object-cover">
+        <!-- ضع هنا رابط صورة "بعد" لنفس الحالة -->
+        <img src="3.png" alt="حالة تبييض أسنان بعد العلاج" class="after-img absolute inset-0 w-full h-full object-cover">
+        <span class="absolute top-4 right-4 bg-black/50 text-white text-xs font-bold px-3 py-1 rounded-full">بعد</span>
+        <span class="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1 rounded-full">قبل</span>
+        <div class="ba-divider"></div>
+        <span class="absolute bottom-4 right-4 left-4 text-center text-white text-sm bg-black/50 rounded-full py-1.5">حالة تبييض أسنان</span>
+      </div>
+    </div>
+  
+  </div>
+</section>
+
+<!-- ===== Why Us ===== -->
+<section id="why-us" class="max-w-7xl mx-auto px-5 md:px-8 py-16 md:py-24">
+  <div class="grid md:grid-cols-2 gap-14 items-center">
+    <div>
+      <span class="text-gold-deep font-bold text-sm">لماذا Florida Dental Clinics</span>
+      <h2 class="display font-extrabold text-3xl md:text-4xl mt-2 mb-6">ثقتك في ابتسامتك تبدأ من هنا</h2>
+      <div class="space-y-6">
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 shrink-0 rounded-full bg-gold-tint flex items-center justify-center text-gold-deep font-bold">✓</div>
+          <div>
+            <h4 class="font-bold mb-1">أحدث الأجهزة والتقنيات</h4>
+            <p class="text-charcoal/60 text-sm">أشعة ثلاثية الأبعاد وأنظمة تشخيص رقمية لخطة علاج دقيقة من أول زيارة.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 shrink-0 rounded-full bg-gold-tint flex items-center justify-center text-gold-deep font-bold">✓</div>
+          <div>
+            <h4 class="font-bold mb-1">تعقيم كامل وفق المعايير العالمية</h4>
+            <p class="text-charcoal/60 text-sm">جميع الأدوات معقّمة بأجهزة أوتوكلاف طبية لضمان سلامتك الكاملة.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start">
+          <div class="w-11 h-11 shrink-0 rounded-full bg-gold-tint flex items-center justify-center text-gold-deep font-bold">✓</div>
+          <div>
+            <h4 class="font-bold mb-1">خبرة أطباء استشاريين</h4>
+            <p class="text-charcoal/60 text-sm">فريق من استشاريي تقويم وزراعة وتجميل الأسنان بخبرة تمتد لسنوات طويلة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-5">
+      <div class="rounded-2xl bg-gold-tint p-6 aspect-square flex flex-col justify-center items-center text-center tooth-mark">
+        <span class="display font-extrabold text-3xl text-gold-deep mb-1">24/7</span>
+        <span class="text-xs text-charcoal/60">دعم واستفسارات واتساب</span>
+      </div>
+      <div class="rounded-2xl gold-grad p-6 aspect-square flex flex-col justify-center items-center text-center mt-8">
+        <span class="display font-extrabold text-3xl text-white mb-1">100%</span>
+        <span class="text-xs text-white/80">أدوات معقّمة لكل مريض</span>
+      </div>
+      <div class="rounded-2xl gold-grad p-6 aspect-square flex flex-col justify-center items-center text-center -mt-8">
+        <span class="display font-extrabold text-3xl text-white mb-1">+12</span>
+        <span class="text-xs text-white/80">سنة خبرة طبية</span>
+      </div>
+      <div class="rounded-2xl bg-gold-tint p-6 aspect-square flex flex-col justify-center items-center text-center">
+        <span class="display font-extrabold text-3xl text-gold-deep mb-1">+5000</span>
+        <span class="text-xs text-charcoal/60">حالة ناجحة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Booking Form ===== -->
+<section id="booking" class="bg-gold-tint py-16 md:py-24">
+  <div class="max-w-3xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-10">
+      <span class="text-gold-deep font-bold text-sm">احجز الآن</span>
+      <h2 class="display font-extrabold text-3xl md:text-4xl mt-2 mb-4">خطوة واحدة تفصلك عن ابتسامتك الجديدة</h2>
+      <p class="text-charcoal/60">املأ بياناتك وسنتواصل معك فورًا عبر واتساب لتأكيد موعدك.</p>
+    </div>
+    <form id="bookingForm" class="bg-white rounded-3xl shadow-xl p-6 md:p-10 space-y-5 border border-gold-light/60">
+      <div>
+        <label for="fullName" class="block text-sm font-bold mb-2">الاسم بالكامل</label>
+        <input required id="fullName" type="text" placeholder="اكتب اسمك هنا" class="w-full rounded-xl border border-gold-light bg-ivory px-4 py-3 text-sm focus:border-gold-deep outline-none">
+      </div>
+      <div>
+        <label for="phone" class="block text-sm font-bold mb-2">رقم الموبايل</label>
+        <input required id="phone" type="tel" pattern="[0-9]{10,15}" placeholder="01012396044" class="w-full rounded-xl border border-gold-light bg-ivory px-4 py-3 text-sm focus:border-gold-deep outline-none" dir="ltr">
+      </div>
+      <div>
+        <label for="service" class="block text-sm font-bold mb-2">الخدمة المطلوبة</label>
+        <select id="service" required class="w-full rounded-xl border border-gold-light bg-ivory px-4 py-3 text-sm focus:border-gold-deep outline-none">
+          <option value="">اختر الخدمة</option>
+          <option value="تقويم الأسنان">تقويم الأسنان</option>
+          <option value="زراعة الأسنان">زراعة الأسنان</option>
+          <option value="تجميل وتبييض الأسنان">تجميل وتبييض الأسنان</option>
+          <option value="استشارة عامة">استشارة عامة</option>
+        </select>
+      </div>
+      <div>
+        <label for="notes" class="block text-sm font-bold mb-2">ملاحظات (اختياري)</label>
+        <textarea id="notes" rows="3" placeholder="اكتب أي تفاصيل إضافية عن حالتك" class="w-full rounded-xl border border-gold-light bg-ivory px-4 py-3 text-sm focus:border-gold-deep outline-none"></textarea>
+      </div>
+      <button type="submit" class="w-full gold-grad text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.23h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm0 18.2h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.81.83-3.02-.2-.31a8.2 8.2 0 1 1 6.96 3.85zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.12.25-.29.37-.44.13-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.42.06-.64.31-.22.24-.85.83-.85 2.02s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+        إرسال البيانات عبر واتساب
+      </button>
+      <p class="text-center text-xs text-charcoal/50">بالضغط على الزر سيتم فتح واتساب على الرقم 01012396044 برسالة جاهزة ببياناتك.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="bg-charcoal text-white/80 pt-16 pb-8" style="background-color:#1D1914;">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2 mb-4">
+        <svg width="32" height="32" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="#D9BE86" stroke-width="4"/><path fill="#D9BE86" d="M50 22c-7 0-10 4-16 4-8 0-13 6-13 16 0 11 6 19 6 29 0 6 3 11 8 11 6 0 6-10 9-17 1-4 3-6 6-6s5 2 6 6c3 7 3 17 9 17 5 0 8-5 8-11 0-10 6-18 6-29 0-10-5-16-13-16-6 0-9-4-16-4z"/></svg>
+        <span class="display font-extrabold text-lg text-white">Florida Dental Clinics</span>
+      </div>
+      <p class="text-sm leading-relaxed max-w-sm text-white/60">عيادات متخصصة في تقويم وزراعة وتجميل الأسنان بالزقازيق، نجمع بين الخبرة الطبية وأحدث التقنيات لنمنحك ابتسامة واثقة وصحية.</p>
+    </div>
+    <div>
+      <h5 class="font-bold text-white mb-4">تواصل معنا</h5>
+      <ul class="space-y-3 text-sm text-white/60">
+        <li>📍 الزقازيق، محافظة الشرقية، مصر</li>
+        <li dir="ltr" class="text-right">📞 01012396044</li>
+        <li>🕒 يوميًا من 10 ص حتى 10 م</li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-bold text-white mb-4">روابط سريعة</h5>
+      <ul class="space-y-3 text-sm text-white/60">
+        <li><a href="#services" class="hover:text-gold transition">خدماتنا</a></li>
+        <li><a href="#before-after" class="hover:text-gold transition">قبل وبعد</a></li>
+        <li><a href="#why-us" class="hover:text-gold transition">لماذا نحن</a></li>
+        <li><a href="#booking" class="hover:text-gold transition">احجز الآن</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 mt-12 pt-6 text-center text-xs text-white/40">
+    © 2026 Florida Dental Clinics — جميع الحقوق محفوظة.
+  </div>
+</footer>
+
+<script>
+  document.getElementById('bookingForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('fullName').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const notes = document.getElementById('notes').value.trim();
+
+    let msg = `مرحبًا، أرغب في حجز كشف في Florida Dental Clinics%0A`;
+    msg += `الاسم: ${encodeURIComponent(name)}%0A`;
+    msg += `رقم الموبايل: ${encodeURIComponent(phone)}%0A`;
+    msg += `الخدمة المطلوبة: ${encodeURIComponent(service)}%0A`;
+    if(notes){ msg += `ملاحظات: ${encodeURIComponent(notes)}`; }
+
+    window.open(`https://wa.me/201012396044?text=${msg}`, '_blank');
+  });
+</script>
+
+</body>
+</html>
